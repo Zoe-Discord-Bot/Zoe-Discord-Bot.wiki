@@ -1,0 +1,1 @@
+Welcome to the Zoe-Discord-Bot wiki!
