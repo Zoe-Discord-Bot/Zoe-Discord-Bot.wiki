@@ -1,7 +1,7 @@
 # Setup a development environment on Windows with Eclipse
 ## Prerequisites
 * Git for Windows : [Link](https://git-scm.com/downloads)
-* Java 11 : [Link](https://www.oracle.com/technetwork/java/javase/downloads/jdk11-downloads-5066655.html)
+* Java 8 : [Link](https://www.oracle.com/technetwork/java/javase/downloads/jdk11-downloads-5066655.html)
 * Eclipse : [Link](https://www.eclipse.org/downloads/)
 ## Steps
 1. Clone the repository : Open in the file explorer the folder where you want to clone the repository. Do a right click on the background and press on _Git Bash here_ ([Example](https://i.imgur.com/cKEeyih.png)). After that, write in the bash the command `git clone https://github.com/KaluNight/Zoe-Discord-Bot.git`(Probably your forked repository in your case) ([Like that](https://i.imgur.com/Kw6KFfE.png)). Press _Enter_ and as you can see, a new folder has been added.
